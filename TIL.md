@@ -14,4 +14,7 @@ Also learnt about DDL commands!
 We did some labs using the create coomand 
 Rules learnt when using the CREATE command while creating a database we use this command: CREATE DATABASE then followed by rhe database name. For example if I want to create reduzer school database i'll just type CREATE DATABASE Reduzer_school;
 Another rule learnt is that evry command should end with a semicolon. We practised the create command under three popular RDBMSs that is the PostgreSQL,MySQL and SQlite.
-Finnaly learnt about creating a table of a database using the DDL CCREATE command even though we did not dive somuch into it becouse of time. We will continue from there tommorow.
+Finnaly learnt about creating a table of a database using the DDL CCREATE command even though we did not dive so much into it becouse of time. We will continue from there tommorow.
+
+## Date 14/12/2026
+Learnt about DDL ALTER TABLE command. This command allows one to add, remove or change table columns without deleting or recreating the table. We went ahead and learnt about the add column aspect of ALTER DDL command. We learnt how this command is used in different RDBMSs that is the SQlite, MySQL and postgreSQL. This Command is used the same accross all the three RDBMSs.The command used is ALTER TABLE followed by the table name then the task to do and in this case ADD COLUMN then the column name to be added and finally the data type. 
